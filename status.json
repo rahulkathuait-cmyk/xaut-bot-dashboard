@@ -1,13 +1,13 @@
 {
- "updated_ist": "28-Nov-2026 17:45:01",
- "updated_ts": 1795868101,
- "phase": "skip",
+ "updated_ist": "29-Nov-2026 10:34:38",
+ "updated_ts": 1795928678,
+ "phase": "waiting",
  "mode": "PAPER + DEMO",
- "expiry": "28-Nov 21:30",
+ "expiry": "29-Nov 21:30",
  "window": "13:00-19:00",
  "settings": {
   "band": 80.0,
-  "entry": "0.06-0.1",
+  "entry": "0.15-0.3",
   "qty": 10000,
   "exit": "2x par adha becho + baaki trailing 50%",
   "one_each": true,
@@ -50,18 +50,8 @@
    "date": "2026-11-03",
    "pnl": -0.5074,
    "exits": 2
-  },
-  {
-   "date": "2026-11-16",
-   "pnl": -1.0413,
-   "exits": 1
-  },
-  {
-   "date": "2026-11-18",
-   "pnl": 0.7202,
-   "exits": 4
   }
  ],
- "total_pnl": -2.5867,
+ "total_pnl": -2.2656,
  "events": []
 }
