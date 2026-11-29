@@ -1,7 +1,7 @@
 {
- "updated_ist": "29-Nov-2026 12:54:56",
- "updated_ts": 1795937096,
- "phase": "waiting",
+ "updated_ist": "29-Nov-2026 13:00:01",
+ "updated_ts": 1795937401,
+ "phase": "no-expiry",
  "mode": "PAPER + DEMO",
  "expiry": "29-Nov 21:30",
  "window": "13:00-19:00",
@@ -53,5 +53,7 @@
   }
  ],
  "total_pnl": -2.2656,
- "events": []
+ "events": [
+  "29-Nov 13:00:01 Aaj (291126) ki XAUT expiry Delta par nahi hai. Agli expiry: 301126, 041226. Bot band."
+ ]
 }
