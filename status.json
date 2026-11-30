@@ -1,6 +1,6 @@
 {
- "updated_ist": "30-Nov-2026 18:04:41",
- "updated_ts": 1796042081,
+ "updated_ist": "30-Nov-2026 18:05:06",
+ "updated_ts": 1796042106,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "30-Nov 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3641.424,
+ "spot": 3641.363,
  "entries_today": 3,
  "positions": [
   {
@@ -26,7 +26,7 @@
    "time": "15:41:36",
    "bid": 0.04,
    "ask": 0.09,
-   "mark": 0.10987302,
+   "mark": 0.10500592,
    "peak": null,
    "stop": null,
    "trail_at": 0.58,
@@ -46,7 +46,7 @@
    "time": "16:37:46",
    "bid": 0.14,
    "ask": 0.25,
-   "mark": 0.14605413,
+   "mark": 0.15365313,
    "peak": null,
    "stop": null,
    "trail_at": 0.5831,
@@ -66,7 +66,7 @@
    "time": "17:39:04",
    "bid": 0.31,
    "ask": 0.5,
-   "mark": 0.36799568,
+   "mark": 0.35459977,
    "peak": null,
    "stop": null,
    "trail_at": 0.5561,
@@ -115,6 +115,9 @@
  ],
  "total_pnl": -2.2656,
  "events": [
+  "30-Nov 18:05:06    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
+  "30-Nov 18:05:06    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
+  "30-Nov 18:05:05    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:04:41    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:04:41    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:04:41    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
@@ -136,9 +139,6 @@
   "30-Nov 16:38:04 \ud83d\udfe2 BUY MORE P-XAUT-3580-301126 x2142 @ 0.28 | ab kul 9426/10000 | avg entry 0.2923",
   "30-Nov 16:37:59 \ud83d\udfe2 BUY MORE P-XAUT-3580-301126 x1500 @ 0.29 | ab kul 7284/10000 | avg entry 0.2959",
   "30-Nov 16:37:53 \ud83d\udfe2 BUY MORE P-XAUT-3580-301126 x1500 @ 0.29 | ab kul 5784/10000 | avg entry 0.2974",
-  "30-Nov 16:37:48 \ud83d\udfe2 BUY MORE P-XAUT-3580-301126 x2142 @ 0.3 | ab kul 4284/10000 | avg entry 0.3000",
-  "30-Nov 16:37:48    \u21b3 DEMO BUY P-XAUT-3580-301126 x0 (limit 0.3) | fill price None | state cancelled",
-  "30-Nov 16:37:47 \ud83d\udfe2 BUY P-XAUT-3580-301126 x2142 @ 0.3 | subah slot (band \u00b180) | spot 3654.26 | trailing chalu hogi bid 0.600 | bid 0.13 x65279 | ask 0.3 x2142 | spread 0.170",
-  "30-Nov 16:22:42    \ud83d\udc49 IP whitelist check karo. Error mein jo client_ip hai use API key mein jodo."
+  "30-Nov 16:37:48 \ud83d\udfe2 BUY MORE P-XAUT-3580-301126 x2142 @ 0.3 | ab kul 4284/10000 | avg entry 0.3000"
  ]
 }
