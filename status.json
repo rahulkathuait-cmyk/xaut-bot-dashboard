@@ -1,6 +1,6 @@
 {
- "updated_ist": "30-Nov-2026 16:46:38",
- "updated_ts": 1796037398,
+ "updated_ist": "30-Nov-2026 16:47:10",
+ "updated_ts": 1796037430,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "30-Nov 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3652.243,
+ "spot": 3652.241,
  "entries_today": 2,
  "positions": [
   {
@@ -26,7 +26,7 @@
    "time": "15:41:36",
    "bid": 0.3,
    "ask": 0.4,
-   "mark": 0.25031836,
+   "mark": 0.24927098,
    "peak": null,
    "stop": null,
    "trail_at": 0.58,
@@ -46,7 +46,7 @@
    "time": "16:37:46",
    "bid": 0.18,
    "ask": 0.38,
-   "mark": 0.24828733,
+   "mark": 0.24932144,
    "peak": null,
    "stop": null,
    "trail_at": 0.5831,
