@@ -1,6 +1,6 @@
 {
- "updated_ist": "30-Nov-2026 17:29:57",
- "updated_ts": 1796039997,
+ "updated_ist": "30-Nov-2026 17:30:59",
+ "updated_ts": 1796040059,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "30-Nov 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3641.607,
+ "spot": 3640.859,
  "entries_today": 2,
  "positions": [
   {
@@ -26,7 +26,7 @@
    "time": "15:41:36",
    "bid": 0.14,
    "ask": 0.2,
-   "mark": 0.10406808,
+   "mark": 0.10504831,
    "peak": null,
    "stop": null,
    "trail_at": 0.58,
@@ -44,14 +44,14 @@
    "entry": 0.291569,
    "qty": 10000,
    "time": "16:37:46",
-   "bid": 0.21,
+   "bid": 0.23,
    "ask": 0.4,
-   "mark": 0.25046482,
+   "mark": 0.26512926,
    "peak": null,
    "stop": null,
    "trail_at": 0.5831,
    "target": null,
-   "unreal": -0.8157,
+   "unreal": -0.6157,
    "demo": "P-XAUT-3580-301126",
    "slot": "subah",
    "target_qty": 10000,
@@ -60,7 +60,7 @@
  ],
  "closed_today": [],
  "realized_today": 0,
- "unreal_today": -2.3157,
+ "unreal_today": -2.1157,
  "history": [
   {
    "date": "2026-10-28",
@@ -95,6 +95,8 @@
  ],
  "total_pnl": -2.2656,
  "events": [
+  "30-Nov 17:30:28    \ud83d\udc49 IP whitelist check karo. Error mein jo client_ip hai use API key mein jodo.",
+  "30-Nov 17:30:28 \u274c\u274c ORDER ACCOUNT CONNECTION FAIL: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n",
   "30-Nov 17:16:48    \ud83d\udc49 IP whitelist check karo. Error mein jo client_ip hai use API key mein jodo.",
   "30-Nov 17:16:48 \u274c\u274c ORDER ACCOUNT CONNECTION FAIL: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n",
   "30-Nov 16:38:09 \ud83d\udfe2 BUY MORE P-XAUT-3580-301126 x574 @ 0.28 | ab kul 10000/10000 | avg entry 0.2916",
