@@ -1,6 +1,6 @@
 {
- "updated_ist": "30-Nov-2026 16:25:22",
- "updated_ts": 1796036122,
+ "updated_ist": "30-Nov-2026 16:25:55",
+ "updated_ts": 1796036155,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "30-Nov 21:30",
@@ -26,7 +26,7 @@
    "time": "15:41:36",
    "bid": 0.26,
    "ask": 0.5,
-   "mark": 0.35155762,
+   "mark": 0.34924575,
    "peak": null,
    "stop": null,
    "trail_at": 0.58,
