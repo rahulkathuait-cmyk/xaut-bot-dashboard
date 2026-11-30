@@ -1,6 +1,6 @@
 {
- "updated_ist": "30-Nov-2026 18:12:11",
- "updated_ts": 1796042531,
+ "updated_ist": "30-Nov-2026 18:12:44",
+ "updated_ts": 1796042564,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "30-Nov 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3640.634,
+ "spot": 3639.306,
  "entries_today": 3,
  "positions": [
   {
@@ -26,7 +26,7 @@
    "time": "15:41:36",
    "bid": 0.04,
    "ask": 0.08,
-   "mark": 0.10402567,
+   "mark": 0.10466158,
    "peak": null,
    "stop": null,
    "trail_at": 0.58,
@@ -44,14 +44,14 @@
    "entry": 0.291569,
    "qty": 10000,
    "time": "16:37:46",
-   "bid": 0.2,
-   "ask": 0.28,
-   "mark": 0.15532692,
+   "bid": 0.17,
+   "ask": 0.3,
+   "mark": 0.15424652,
    "peak": null,
    "stop": null,
    "trail_at": 0.5831,
    "target": null,
-   "unreal": -0.9157,
+   "unreal": -1.2157,
    "demo": "P-XAUT-3580-301126",
    "slot": "subah",
    "target_qty": 10000,
@@ -64,14 +64,14 @@
    "entry": 0.278044,
    "qty": 10000,
    "time": "17:39:04",
-   "bid": 0.31,
+   "bid": 0.3,
    "ask": 0.5,
-   "mark": 0.34704455,
+   "mark": 0.3237221,
    "peak": null,
    "stop": null,
    "trail_at": 0.5561,
    "target": null,
-   "unreal": 0.3196,
+   "unreal": 0.2196,
    "demo": "C-XAUT-3690-301126",
    "slot": "shaam",
    "target_qty": 10000,
@@ -80,7 +80,7 @@
  ],
  "closed_today": [],
  "realized_today": 0,
- "unreal_today": -3.0961,
+ "unreal_today": -3.4961,
  "history": [
   {
    "date": "2026-10-28",
@@ -115,6 +115,9 @@
  ],
  "total_pnl": -2.2656,
  "events": [
+  "30-Nov 18:12:44    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
+  "30-Nov 18:12:43    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
+  "30-Nov 18:12:43    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:12:11    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:12:10    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:12:10    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
@@ -136,9 +139,6 @@
   "30-Nov 18:08:55    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:08:55    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:08:55    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
-  "30-Nov 18:08:22    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
-  "30-Nov 18:08:22    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
-  "30-Nov 18:08:21    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
-  "30-Nov 18:07:49    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}"
+  "30-Nov 18:08:22    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}"
  ]
 }
