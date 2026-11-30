@@ -1,6 +1,6 @@
 {
- "updated_ist": "30-Nov-2026 18:06:11",
- "updated_ts": 1796042171,
+ "updated_ist": "30-Nov-2026 18:06:43",
+ "updated_ts": 1796042203,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "30-Nov 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3641.892,
+ "spot": 3641.126,
  "entries_today": 3,
  "positions": [
   {
@@ -26,7 +26,7 @@
    "time": "15:41:36",
    "bid": 0.04,
    "ask": 0.09,
-   "mark": 0.10482659,
+   "mark": 0.10743084,
    "peak": null,
    "stop": null,
    "trail_at": 0.58,
@@ -45,8 +45,8 @@
    "qty": 10000,
    "time": "16:37:46",
    "bid": 0.14,
-   "ask": 0.25,
-   "mark": 0.15391453,
+   "ask": 0.23,
+   "mark": 0.14984142,
    "peak": null,
    "stop": null,
    "trail_at": 0.5831,
@@ -65,8 +65,8 @@
    "qty": 10000,
    "time": "17:39:04",
    "bid": 0.31,
-   "ask": 0.6,
-   "mark": 0.44992899,
+   "ask": 0.5,
+   "mark": 0.35922163,
    "peak": null,
    "stop": null,
    "trail_at": 0.5561,
@@ -115,6 +115,9 @@
  ],
  "total_pnl": -2.2656,
  "events": [
+  "30-Nov 18:06:43    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
+  "30-Nov 18:06:43    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
+  "30-Nov 18:06:43    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:06:11    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:06:10    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:06:10    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
@@ -136,9 +139,6 @@
   "30-Nov 17:39:14 \ud83d\udfe2 BUY MORE C-XAUT-3690-301126 x1956 @ 0.27 | ab kul 5868/10000 | avg entry 0.2833",
   "30-Nov 17:39:07 \ud83d\udfe2 BUY MORE C-XAUT-3690-301126 x1956 @ 0.29 | ab kul 3912/10000 | avg entry 0.2900",
   "30-Nov 17:39:07    \u21b3 DEMO BUY C-XAUT-3690-301126 x0 (limit 0.29) | fill price None | state cancelled",
-  "30-Nov 17:39:06 \ud83d\udfe2 BUY C-XAUT-3690-301126 x1956 @ 0.29 | shaam slot (band \u00b160) | spot 3633.98 | trailing chalu hogi bid 0.580 | bid 0.22 x3700 | ask 0.29 x1956 | spread 0.070",
-  "30-Nov 17:30:28    \ud83d\udc49 IP whitelist check karo. Error mein jo client_ip hai use API key mein jodo.",
-  "30-Nov 17:30:28 \u274c\u274c ORDER ACCOUNT CONNECTION FAIL: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 17:16:48    \ud83d\udc49 IP whitelist check karo. Error mein jo client_ip hai use API key mein jodo."
+  "30-Nov 17:39:06 \ud83d\udfe2 BUY C-XAUT-3690-301126 x1956 @ 0.29 | shaam slot (band \u00b160) | spot 3633.98 | trailing chalu hogi bid 0.580 | bid 0.22 x3700 | ask 0.29 x1956 | spread 0.070"
  ]
 }
