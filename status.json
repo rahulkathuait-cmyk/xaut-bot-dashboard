@@ -1,15 +1,15 @@
 {
- "updated_ist": "29-Nov-2026 13:00:01",
- "updated_ts": 1795937401,
- "phase": "no-expiry",
+ "updated_ist": "30-Nov-2026 12:15:02",
+ "updated_ts": 1796021102,
+ "phase": "waiting",
  "mode": "PAPER + DEMO",
- "expiry": "29-Nov 21:30",
+ "expiry": "30-Nov 21:30",
  "window": "13:00-19:00",
  "settings": {
   "band": 80.0,
   "entry": "0.15-0.3",
   "qty": 10000,
-  "exit": "2x par adha becho + baaki trailing 50%",
+  "exit": "2x par adha becho + baaki trailing 50% + 10x se thoda-thoda",
   "one_each": true,
   "shaam_slot": "17:00 se, band \u00b160"
  },
@@ -53,7 +53,5 @@
   }
  ],
  "total_pnl": -2.2656,
- "events": [
-  "29-Nov 13:00:01 Aaj (291126) ki XAUT expiry Delta par nahi hai. Agli expiry: 301126, 041226. Bot band."
- ]
+ "events": []
 }
