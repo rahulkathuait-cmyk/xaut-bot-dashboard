@@ -1,6 +1,6 @@
 {
- "updated_ist": "30-Nov-2026 18:37:20",
- "updated_ts": 1796044040,
+ "updated_ist": "30-Nov-2026 18:37:53",
+ "updated_ts": 1796044073,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "30-Nov 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3633.517,
+ "spot": 3635.02,
  "entries_today": 3,
  "positions": [
   {
@@ -26,7 +26,7 @@
    "time": "15:41:36",
    "bid": 0.04,
    "ask": 0.09,
-   "mark": 0.05668653,
+   "mark": 0.05906881,
    "peak": null,
    "stop": null,
    "trail_at": 0.58,
@@ -46,7 +46,7 @@
    "time": "16:37:46",
    "bid": 0.29,
    "ask": 0.3,
-   "mark": 0.14801361,
+   "mark": 0.14127722,
    "peak": null,
    "stop": null,
    "trail_at": 0.5831,
@@ -66,7 +66,7 @@
    "time": "17:39:04",
    "bid": 0.06,
    "ask": 0.27,
-   "mark": 0.16065829,
+   "mark": 0.16830669,
    "peak": null,
    "stop": null,
    "trail_at": 0.5561,
@@ -115,6 +115,9 @@
  ],
  "total_pnl": -2.2656,
  "events": [
+  "30-Nov 18:37:53    \u21b3 DEMO BUY C-XAUT-3690-301126 x10000 (limit 0.29) | fill price 0.2 | state closed",
+  "30-Nov 18:37:53    \u21b3 DEMO BUY P-XAUT-3580-301126 x10000 (limit 0.3) | fill price 0.2 | state closed",
+  "30-Nov 18:37:52    \u21b3 DEMO BUY C-XAUT-3720-301126 x10000 (limit 0.29) | fill price 0.2 | state closed",
   "30-Nov 18:24:37    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:24:37    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:24:05    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
@@ -136,9 +139,6 @@
   "30-Nov 18:21:25    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:21:25    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
   "30-Nov 18:20:53    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
-  "30-Nov 18:20:53    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
-  "30-Nov 18:20:53    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
-  "30-Nov 18:20:21    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
-  "30-Nov 18:20:20    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}"
+  "30-Nov 18:20:53    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}"
  ]
 }
