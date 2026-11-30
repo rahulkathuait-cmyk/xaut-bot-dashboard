@@ -1,6 +1,6 @@
 {
- "updated_ist": "30-Nov-2026 15:41:36",
- "updated_ts": 1796033496,
+ "updated_ist": "30-Nov-2026 15:42:00",
+ "updated_ts": 1796033520,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "30-Nov 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3642.81,
+ "spot": 3643.38,
  "entries_today": 1,
  "positions": [
   {
@@ -22,17 +22,17 @@
    "type": "CE",
    "strike": 3720.0,
    "entry": 0.29,
-   "qty": 1842,
+   "qty": 10000,
    "time": "15:41:36",
    "bid": 0.15,
    "ask": 0.29,
-   "mark": 0.25732948,
+   "mark": 0.25755845,
    "peak": null,
    "stop": null,
    "trail_at": 0.58,
    "target": null,
-   "unreal": -0.2579,
-   "demo": null,
+   "unreal": -1.4,
+   "demo": "C-XAUT-3720-301126",
    "slot": "subah",
    "target_qty": 10000,
    "half_sold": 0
@@ -40,7 +40,7 @@
  ],
  "closed_today": [],
  "realized_today": 0,
- "unreal_today": -0.2579,
+ "unreal_today": -1.4,
  "history": [
   {
    "date": "2026-10-28",
@@ -74,5 +74,13 @@
   }
  ],
  "total_pnl": -2.2656,
- "events": []
+ "events": [
+  "30-Nov 15:42:00 \ud83d\udfe2 BUY MORE C-XAUT-3720-301126 x790 @ 0.29 | ab kul 10000/10000 | avg entry 0.2900",
+  "30-Nov 15:41:54 \ud83d\udfe2 BUY MORE C-XAUT-3720-301126 x1842 @ 0.29 | ab kul 9210/10000 | avg entry 0.2900",
+  "30-Nov 15:41:49 \ud83d\udfe2 BUY MORE C-XAUT-3720-301126 x1842 @ 0.29 | ab kul 7368/10000 | avg entry 0.2900",
+  "30-Nov 15:41:44 \ud83d\udfe2 BUY MORE C-XAUT-3720-301126 x1842 @ 0.29 | ab kul 5526/10000 | avg entry 0.2900",
+  "30-Nov 15:41:39 \ud83d\udfe2 BUY MORE C-XAUT-3720-301126 x1842 @ 0.29 | ab kul 3684/10000 | avg entry 0.2900",
+  "30-Nov 15:41:39    \u21b3 DEMO BUY C-XAUT-3720-301126 x0 (limit 0.29) | fill price None | state cancelled",
+  "30-Nov 15:41:38 \ud83d\udfe2 BUY C-XAUT-3720-301126 x1842 @ 0.29 | subah slot (band \u00b180) | spot 3642.81 | trailing chalu hogi bid 0.580 | bid 0.15 x3000 | ask 0.29 x1842 | spread 0.140"
+ ]
 }
