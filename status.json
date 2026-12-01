@@ -1,6 +1,6 @@
 {
- "updated_ist": "01-Dec-2026 20:47:06",
- "updated_ts": 1796138226,
+ "updated_ist": "01-Dec-2026 20:47:53",
+ "updated_ts": 1796138273,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "01-Dec 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3609.7,
+ "spot": 3611.575,
  "entries_today": 4,
  "positions": [
   {
@@ -26,7 +26,7 @@
    "time": "16:02:06",
    "bid": 0.01,
    "ask": 0.1,
-   "mark": 0.06528745,
+   "mark": 0.04415898,
    "peak": null,
    "stop": null,
    "trail_at": 0.6,
@@ -58,26 +58,6 @@
    "half_sold": 0
   },
   {
-   "symbol": "P-XAUT-3600-011226",
-   "type": "PE",
-   "strike": 3600.0,
-   "entry": 0.3,
-   "qty": 5000,
-   "time": "17:42:35",
-   "bid": 1.97,
-   "ask": 2.9,
-   "mark": 4.41884598,
-   "peak": 1.97,
-   "stop": 0.985,
-   "trail_at": 0.6,
-   "target": null,
-   "unreal": 8.35,
-   "demo": "P-XAUT-3600-011226",
-   "slot": "shaam",
-   "target_qty": 10000,
-   "half_sold": 5000
-  },
-  {
    "symbol": "C-XAUT-3720-011226",
    "type": "CE",
    "strike": 3720.0,
@@ -98,9 +78,16 @@
    "half_sold": 0
   }
  ],
- "closed_today": [],
- "realized_today": 1.7935,
- "unreal_today": -0.35,
+ "closed_today": [
+  {
+   "symbol": "P-XAUT-3600-011226",
+   "entry": 0.3,
+   "exit": 0.8,
+   "pnl": 4.077
+  }
+ ],
+ "realized_today": 4.077,
+ "unreal_today": -8.7,
  "history": [
   {
    "date": "2026-10-28",
@@ -139,12 +126,15 @@
   },
   {
    "date": "2026-12-01",
-   "pnl": 1.7935,
-   "exits": 1
+   "pnl": 4.077,
+   "exits": 3
   }
  ],
- "total_pnl": -3.719,
+ "total_pnl": -1.4355,
  "events": [
+  "01-Dec 20:47:53 \ud83c\udfaf SELL P-XAUT-3600-011226 x3887 @ 0.8 (entry 0.3) | trail bid (peak 1.970, stop 0.985) | PnL \u2248 $1.766914",
+  "01-Dec 20:47:23    \u21b3 DEMO SELL P-XAUT-3600-011226 x5000 | fill price 0.1 | state closed",
+  "01-Dec 20:47:22 \ud83c\udfaf SELL P-XAUT-3600-011226 x1113 @ 0.81 (entry 0.3) | trail bid (peak 1.970, stop 0.985) | PnL \u2248 $0.516607",
   "01-Dec 20:47:01 \ud83d\udcb0 SELL P-XAUT-3600-011226 x5000 @ 0.7 (entry 0.3) | adha becho 2x | PnL \u2248 $1.793500 | baaki 5000 par trailing",
   "01-Dec 20:47:01    \u21b3 DEMO SELL P-XAUT-3600-011226 x5000 | fill price 0.1 | state closed",
   "01-Dec 18:30:18    \u21b3 DEMO BUY C-XAUT-3720-011226 x10000 (limit 0.3) | fill price 0.2 | state closed",
