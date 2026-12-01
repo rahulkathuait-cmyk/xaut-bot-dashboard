@@ -1,6 +1,6 @@
 {
- "updated_ist": "01-Dec-2026 21:27:19",
- "updated_ts": 1796140639,
+ "updated_ist": "01-Dec-2026 21:37:35",
+ "updated_ts": 1796141255,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "01-Dec 21:30",
@@ -14,80 +14,37 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3605.828,
+ "spot": 3604.106,
  "entries_today": 4,
- "positions": [
-  {
-   "symbol": "P-XAUT-3570-011226",
-   "type": "PE",
-   "strike": 3570.0,
-   "entry": 0.3,
-   "qty": 10000,
-   "time": "16:02:06",
-   "bid": 0.01,
-   "ask": 0.06,
-   "mark": 0.01,
-   "peak": null,
-   "stop": null,
-   "trail_at": 0.6,
-   "target": null,
-   "unreal": -2.9,
-   "demo": "P-XAUT-3580-011226",
-   "slot": "subah",
-   "target_qty": 10000,
-   "half_sold": 0
-  },
-  {
-   "symbol": "C-XAUT-3730-011226",
-   "type": "CE",
-   "strike": 3730.0,
-   "entry": 0.3,
-   "qty": 10000,
-   "time": "16:38:05",
-   "bid": 0.0,
-   "ask": 0.01,
-   "mark": 0.01,
-   "peak": null,
-   "stop": null,
-   "trail_at": 0.6,
-   "target": null,
-   "unreal": -3.0,
-   "demo": "C-XAUT-3730-011226",
-   "slot": "subah",
-   "target_qty": 10000,
-   "half_sold": 0
-  },
-  {
-   "symbol": "C-XAUT-3720-011226",
-   "type": "CE",
-   "strike": 3720.0,
-   "entry": 0.3,
-   "qty": 10000,
-   "time": "18:30:15",
-   "bid": 0.0,
-   "ask": 0.01,
-   "mark": 0.01,
-   "peak": null,
-   "stop": null,
-   "trail_at": 0.6,
-   "target": null,
-   "unreal": -3.0,
-   "demo": "C-XAUT-3720-011226",
-   "slot": "shaam",
-   "target_qty": 10000,
-   "half_sold": 0
-  }
- ],
+ "positions": [],
  "closed_today": [
   {
    "symbol": "P-XAUT-3600-011226",
    "entry": 0.3,
    "exit": 0.8,
    "pnl": 4.077
+  },
+  {
+   "symbol": "P-XAUT-3570-011226",
+   "entry": 0.3,
+   "exit": 0.0,
+   "pnl": -3.1239
+  },
+  {
+   "symbol": "C-XAUT-3730-011226",
+   "entry": 0.3,
+   "exit": 0.0,
+   "pnl": -3.1239
+  },
+  {
+   "symbol": "C-XAUT-3720-011226",
+   "entry": 0.3,
+   "exit": 0.0,
+   "pnl": -3.1239
   }
  ],
- "realized_today": 4.077,
- "unreal_today": -8.9,
+ "realized_today": -5.2947,
+ "unreal_today": 0.0,
  "history": [
   {
    "date": "2026-10-28",
@@ -126,12 +83,15 @@
   },
   {
    "date": "2026-12-01",
-   "pnl": 4.077,
-   "exits": 3
+   "pnl": -5.2947,
+   "exits": 6
   }
  ],
- "total_pnl": -1.4355,
+ "total_pnl": -10.8072,
  "events": [
+  "01-Dec 21:37:35 EXPIRY C-XAUT-3720-011226 x10000 entry 0.3 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-3.123900",
+  "01-Dec 21:35:33 EXPIRY C-XAUT-3730-011226 x10000 entry 0.3 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-3.123900",
+  "01-Dec 21:33:32 EXPIRY P-XAUT-3570-011226 x10000 entry 0.3 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-3.123900",
   "01-Dec 20:47:53 \ud83c\udfaf SELL P-XAUT-3600-011226 x3887 @ 0.8 (entry 0.3) | trail bid (peak 1.970, stop 0.985) | PnL \u2248 $1.766914",
   "01-Dec 20:47:23    \u21b3 DEMO SELL P-XAUT-3600-011226 x5000 | fill price 0.1 | state closed",
   "01-Dec 20:47:22 \ud83c\udfaf SELL P-XAUT-3600-011226 x1113 @ 0.81 (entry 0.3) | trail bid (peak 1.970, stop 0.985) | PnL \u2248 $0.516607",
