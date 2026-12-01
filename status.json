@@ -1,6 +1,6 @@
 {
- "updated_ist": "01-Dec-2026 20:46:44",
- "updated_ts": 1796138204,
+ "updated_ist": "01-Dec-2026 20:47:06",
+ "updated_ts": 1796138226,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "01-Dec 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3614.407,
+ "spot": 3609.7,
  "entries_today": 4,
  "positions": [
   {
@@ -26,7 +26,7 @@
    "time": "16:02:06",
    "bid": 0.01,
    "ask": 0.1,
-   "mark": 0.06168173,
+   "mark": 0.06528745,
    "peak": null,
    "stop": null,
    "trail_at": 0.6,
@@ -62,20 +62,20 @@
    "type": "PE",
    "strike": 3600.0,
    "entry": 0.3,
-   "qty": 10000,
+   "qty": 5000,
    "time": "17:42:35",
-   "bid": 0.38,
-   "ask": 0.39,
-   "mark": 0.58138922,
-   "peak": null,
-   "stop": null,
+   "bid": 1.97,
+   "ask": 2.9,
+   "mark": 4.41884598,
+   "peak": 1.97,
+   "stop": 0.985,
    "trail_at": 0.6,
    "target": null,
-   "unreal": 0.8,
+   "unreal": 8.35,
    "demo": "P-XAUT-3600-011226",
    "slot": "shaam",
    "target_qty": 10000,
-   "half_sold": 0
+   "half_sold": 5000
   },
   {
    "symbol": "C-XAUT-3720-011226",
@@ -99,8 +99,8 @@
   }
  ],
  "closed_today": [],
- "realized_today": 0,
- "unreal_today": -7.9,
+ "realized_today": 1.7935,
+ "unreal_today": -0.35,
  "history": [
   {
    "date": "2026-10-28",
@@ -136,10 +136,17 @@
    "date": "2026-11-30",
    "pnl": -3.2469,
    "exits": 4
+  },
+  {
+   "date": "2026-12-01",
+   "pnl": 1.7935,
+   "exits": 1
   }
  ],
- "total_pnl": -5.5125,
+ "total_pnl": -3.719,
  "events": [
+  "01-Dec 20:47:01 \ud83d\udcb0 SELL P-XAUT-3600-011226 x5000 @ 0.7 (entry 0.3) | adha becho 2x | PnL \u2248 $1.793500 | baaki 5000 par trailing",
+  "01-Dec 20:47:01    \u21b3 DEMO SELL P-XAUT-3600-011226 x5000 | fill price 0.1 | state closed",
   "01-Dec 18:30:18    \u21b3 DEMO BUY C-XAUT-3720-011226 x10000 (limit 0.3) | fill price 0.2 | state closed",
   "01-Dec 18:30:16 \ud83d\udfe2 BUY C-XAUT-3720-011226 x10000 @ 0.3 | shaam slot (band \u00b160) | spot 3660.24 | trailing chalu hogi bid 0.600 | bid 0.26 x3928 | ask 0.3 x67863 | spread 0.040",
   "01-Dec 17:42:38    \u21b3 DEMO BUY P-XAUT-3600-011226 x10000 (limit 0.3) | fill price 0.2 | state closed",
