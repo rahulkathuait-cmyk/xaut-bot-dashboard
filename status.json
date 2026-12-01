@@ -1,9 +1,9 @@
 {
- "updated_ist": "30-Nov-2026 21:35:36",
- "updated_ts": 1796054736,
- "phase": "done",
+ "updated_ist": "01-Dec-2026 12:15:02",
+ "updated_ts": 1796107502,
+ "phase": "waiting",
  "mode": "PAPER + DEMO",
- "expiry": "30-Nov 21:30",
+ "expiry": "01-Dec 21:30",
  "window": "13:00-19:00",
  "settings": {
   "band": 80.0,
@@ -14,30 +14,11 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3632.55,
- "entries_today": 3,
+ "spot": null,
+ "entries_today": 0,
  "positions": [],
- "closed_today": [
-  {
-   "symbol": "P-XAUT-3580-301126",
-   "entry": 0.291569,
-   "exit": 0.6,
-   "pnl": 2.6682
-  },
-  {
-   "symbol": "C-XAUT-3720-301126",
-   "entry": 0.29,
-   "exit": 0.0,
-   "pnl": -3.0198
-  },
-  {
-   "symbol": "C-XAUT-3690-301126",
-   "entry": 0.278044,
-   "exit": 0.0,
-   "pnl": -2.8953
-  }
- ],
- "realized_today": -3.2469,
+ "closed_today": [],
+ "realized_today": 0,
  "unreal_today": 0.0,
  "history": [
   {
@@ -77,31 +58,5 @@
   }
  ],
  "total_pnl": -5.5125,
- "events": [
-  "30-Nov 21:35:36 \ud83d\udcca Aaj: 3 trades | 1 jeete | kharcha $5.680440 | total PnL \u2248 $-3.246885",
-  "30-Nov 21:35:34 EXPIRY C-XAUT-3690-301126 x10000 entry 0.278044 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-2.895272",
-  "30-Nov 21:33:33 EXPIRY C-XAUT-3720-301126 x10000 entry 0.29 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-3.019770",
-  "30-Nov 19:55:56    \u21b3 DEMO SELL P-XAUT-3580-301126 x5000 | fill price 0.1 | state closed",
-  "30-Nov 19:55:56 \ud83c\udfaf SELL P-XAUT-3580-301126 x5000 @ 0.6 (entry 0.291569) | trail bid (peak 1.290, stop 0.645) | PnL \u2248 $1.358046",
-  "30-Nov 19:34:18 \ud83d\udcb0 SELL P-XAUT-3580-301126 x5000 @ 0.59 (entry 0.291569) | adha becho 2x | PnL \u2248 $1.310111 | baaki 5000 par trailing",
-  "30-Nov 19:34:18    \u21b3 DEMO SELL P-XAUT-3580-301126 x5000 | fill price 0.1 | state closed",
-  "30-Nov 18:37:53    \u21b3 DEMO BUY C-XAUT-3690-301126 x10000 (limit 0.29) | fill price 0.2 | state closed",
-  "30-Nov 18:37:53    \u21b3 DEMO BUY P-XAUT-3580-301126 x10000 (limit 0.3) | fill price 0.2 | state closed",
-  "30-Nov 18:37:52    \u21b3 DEMO BUY C-XAUT-3720-301126 x10000 (limit 0.29) | fill price 0.2 | state closed",
-  "30-Nov 18:24:37    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
-  "30-Nov 18:24:37    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 400: {'code': 'market_disrupted_cancel_only_mode'}",
-  "30-Nov 18:24:05    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:24:05    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:24:05    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:23:37    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:23:37    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:23:37    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:23:01    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:23:01    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:23:01    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:22:34    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:22:33    \u21b3 DEMO BUY P-XAUT-3580-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:22:33    \u21b3 DEMO BUY C-XAUT-3720-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n",
-  "30-Nov 18:21:58    \u21b3 DEMO BUY C-XAUT-3690-301126 fail: HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0 (Ubuntu)</center>\r\n</body>\r\n</html>\r\n"
- ]
+ "events": []
 }
