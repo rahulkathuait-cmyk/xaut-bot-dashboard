@@ -1,7 +1,7 @@
 {
- "updated_ist": "01-Dec-2026 21:37:35",
- "updated_ts": 1796141255,
- "phase": "running",
+ "updated_ist": "01-Dec-2026 21:37:36",
+ "updated_ts": 1796141256,
+ "phase": "done",
  "mode": "PAPER + DEMO",
  "expiry": "01-Dec 21:30",
  "window": "13:00-19:00",
@@ -89,6 +89,7 @@
  ],
  "total_pnl": -10.8072,
  "events": [
+  "01-Dec 21:37:36 \ud83d\udcca Aaj: 4 trades | 1 jeete | kharcha $9.000000 | total PnL \u2248 $-5.294680",
   "01-Dec 21:37:35 EXPIRY C-XAUT-3720-011226 x10000 entry 0.3 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-3.123900",
   "01-Dec 21:35:33 EXPIRY C-XAUT-3730-011226 x10000 entry 0.3 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-3.123900",
   "01-Dec 21:33:32 EXPIRY P-XAUT-3570-011226 x10000 entry 0.3 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-3.123900",
