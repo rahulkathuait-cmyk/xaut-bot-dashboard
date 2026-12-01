@@ -1,6 +1,6 @@
 {
- "updated_ist": "01-Dec-2026 14:12:47",
- "updated_ts": 1796114567,
+ "updated_ist": "01-Dec-2026 14:15:48",
+ "updated_ts": 1796114748,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "01-Dec 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3644.147,
+ "spot": 3643.271,
  "entries_today": 0,
  "positions": [],
  "closed_today": [],
