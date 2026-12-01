@@ -1,6 +1,6 @@
 {
- "updated_ist": "01-Dec-2026 16:01:55",
- "updated_ts": 1796121115,
+ "updated_ist": "01-Dec-2026 16:04:57",
+ "updated_ts": 1796121297,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "01-Dec 21:30",
@@ -14,12 +14,33 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3649.382,
- "entries_today": 0,
- "positions": [],
+ "spot": 3649.335,
+ "entries_today": 1,
+ "positions": [
+  {
+   "symbol": "P-XAUT-3570-011226",
+   "type": "PE",
+   "strike": 3570.0,
+   "entry": 0.3,
+   "qty": 10000,
+   "time": "16:02:06",
+   "bid": 0.24,
+   "ask": 0.3,
+   "mark": 0.19571205,
+   "peak": null,
+   "stop": null,
+   "trail_at": 0.6,
+   "target": null,
+   "unreal": -0.6,
+   "demo": "P-XAUT-3580-011226",
+   "slot": "subah",
+   "target_qty": 10000,
+   "half_sold": 0
+  }
+ ],
  "closed_today": [],
  "realized_today": 0,
- "unreal_today": 0.0,
+ "unreal_today": -0.6,
  "history": [
   {
    "date": "2026-10-28",
@@ -58,5 +79,8 @@
   }
  ],
  "total_pnl": -5.5125,
- "events": []
+ "events": [
+  "01-Dec 16:02:07    \u21b3 DEMO BUY P-XAUT-3580-011226 x10000 (limit 0.3) | fill price 0.2 | state closed",
+  "01-Dec 16:02:06 \ud83d\udfe2 BUY P-XAUT-3570-011226 x10000 @ 0.3 | subah slot (band \u00b180) | spot 3649.38 | trailing chalu hogi bid 0.600 | bid 0.24 x8649 | ask 0.3 x96860 | spread 0.060"
+ ]
 }
