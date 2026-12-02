@@ -1,6 +1,6 @@
 {
- "updated_ist": "02-Dec-2026 15:22:38",
- "updated_ts": 1796205158,
+ "updated_ist": "02-Dec-2026 15:25:39",
+ "updated_ts": 1796205339,
  "phase": "running",
  "mode": "PAPER + DEMO",
  "expiry": "02-Dec 21:30",
@@ -14,7 +14,7 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3618.535,
+ "spot": 3618.427,
  "entries_today": 2,
  "positions": [
   {
@@ -24,14 +24,14 @@
    "entry": 0.3,
    "qty": 10000,
    "time": "14:26:16",
-   "bid": 0.25,
+   "bid": 0.26,
    "ask": 0.3,
-   "mark": 0.17007744,
+   "mark": 0.15461896,
    "peak": null,
    "stop": null,
    "trail_at": 0.6,
    "target": null,
-   "unreal": -0.5,
+   "unreal": -0.4,
    "demo": "P-XAUT-3540-021226",
    "slot": "subah",
    "target_qty": 10000,
@@ -46,7 +46,7 @@
    "time": "14:55:15",
    "bid": 0.12,
    "ask": 0.29,
-   "mark": 0.14020479,
+   "mark": 0.15461608,
    "peak": null,
    "stop": null,
    "trail_at": 0.6,
@@ -60,7 +60,7 @@
  ],
  "closed_today": [],
  "realized_today": 0,
- "unreal_today": -2.3,
+ "unreal_today": -2.2,
  "history": [
   {
    "date": "2026-10-28",
