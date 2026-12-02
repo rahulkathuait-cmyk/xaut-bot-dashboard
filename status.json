@@ -1,9 +1,9 @@
 {
- "updated_ist": "01-Dec-2026 21:37:36",
- "updated_ts": 1796141256,
- "phase": "done",
+ "updated_ist": "02-Dec-2026 12:15:02",
+ "updated_ts": 1796193902,
+ "phase": "waiting",
  "mode": "PAPER + DEMO",
- "expiry": "01-Dec 21:30",
+ "expiry": "02-Dec 21:30",
  "window": "13:00-19:00",
  "settings": {
   "band": 80.0,
@@ -14,36 +14,11 @@
   "shaam_slot": "17:00 se, band \u00b160"
  },
  "trade_ok": true,
- "spot": 3604.106,
- "entries_today": 4,
+ "spot": null,
+ "entries_today": 0,
  "positions": [],
- "closed_today": [
-  {
-   "symbol": "P-XAUT-3600-011226",
-   "entry": 0.3,
-   "exit": 0.8,
-   "pnl": 4.077
-  },
-  {
-   "symbol": "P-XAUT-3570-011226",
-   "entry": 0.3,
-   "exit": 0.0,
-   "pnl": -3.1239
-  },
-  {
-   "symbol": "C-XAUT-3730-011226",
-   "entry": 0.3,
-   "exit": 0.0,
-   "pnl": -3.1239
-  },
-  {
-   "symbol": "C-XAUT-3720-011226",
-   "entry": 0.3,
-   "exit": 0.0,
-   "pnl": -3.1239
-  }
- ],
- "realized_today": -5.2947,
+ "closed_today": [],
+ "realized_today": 0,
  "unreal_today": 0.0,
  "history": [
   {
@@ -88,23 +63,5 @@
   }
  ],
  "total_pnl": -10.8072,
- "events": [
-  "01-Dec 21:37:36 \ud83d\udcca Aaj: 4 trades | 1 jeete | kharcha $9.000000 | total PnL \u2248 $-5.294680",
-  "01-Dec 21:37:35 EXPIRY C-XAUT-3720-011226 x10000 entry 0.3 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-3.123900",
-  "01-Dec 21:35:33 EXPIRY C-XAUT-3730-011226 x10000 entry 0.3 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-3.123900",
-  "01-Dec 21:33:32 EXPIRY P-XAUT-3570-011226 x10000 entry 0.3 -> payout 0.000 (OTM, last spot (approx)) | PnL \u2248 $-3.123900",
-  "01-Dec 20:47:53 \ud83c\udfaf SELL P-XAUT-3600-011226 x3887 @ 0.8 (entry 0.3) | trail bid (peak 1.970, stop 0.985) | PnL \u2248 $1.766914",
-  "01-Dec 20:47:23    \u21b3 DEMO SELL P-XAUT-3600-011226 x5000 | fill price 0.1 | state closed",
-  "01-Dec 20:47:22 \ud83c\udfaf SELL P-XAUT-3600-011226 x1113 @ 0.81 (entry 0.3) | trail bid (peak 1.970, stop 0.985) | PnL \u2248 $0.516607",
-  "01-Dec 20:47:01 \ud83d\udcb0 SELL P-XAUT-3600-011226 x5000 @ 0.7 (entry 0.3) | adha becho 2x | PnL \u2248 $1.793500 | baaki 5000 par trailing",
-  "01-Dec 20:47:01    \u21b3 DEMO SELL P-XAUT-3600-011226 x5000 | fill price 0.1 | state closed",
-  "01-Dec 18:30:18    \u21b3 DEMO BUY C-XAUT-3720-011226 x10000 (limit 0.3) | fill price 0.2 | state closed",
-  "01-Dec 18:30:16 \ud83d\udfe2 BUY C-XAUT-3720-011226 x10000 @ 0.3 | shaam slot (band \u00b160) | spot 3660.24 | trailing chalu hogi bid 0.600 | bid 0.26 x3928 | ask 0.3 x67863 | spread 0.040",
-  "01-Dec 17:42:38    \u21b3 DEMO BUY P-XAUT-3600-011226 x10000 (limit 0.3) | fill price 0.2 | state closed",
-  "01-Dec 17:42:37 \ud83d\udfe2 BUY P-XAUT-3600-011226 x10000 @ 0.3 | shaam slot (band \u00b160) | spot 3656.96 | trailing chalu hogi bid 0.600 | bid 0.23 x200 | ask 0.3 x12692 | spread 0.070",
-  "01-Dec 16:38:08    \u21b3 DEMO BUY C-XAUT-3730-011226 x10000 (limit 0.3) | fill price 0.2 | state closed",
-  "01-Dec 16:38:06 \ud83d\udfe2 BUY C-XAUT-3730-011226 x10000 @ 0.3 | subah slot (band \u00b180) | spot 3650.47 | trailing chalu hogi bid 0.600 | bid 0.08 x6000 | ask 0.3 x95758 | spread 0.220",
-  "01-Dec 16:02:07    \u21b3 DEMO BUY P-XAUT-3580-011226 x10000 (limit 0.3) | fill price 0.2 | state closed",
-  "01-Dec 16:02:06 \ud83d\udfe2 BUY P-XAUT-3570-011226 x10000 @ 0.3 | subah slot (band \u00b180) | spot 3649.38 | trailing chalu hogi bid 0.600 | bid 0.24 x8649 | ask 0.3 x96860 | spread 0.060"
- ]
+ "events": []
 }
